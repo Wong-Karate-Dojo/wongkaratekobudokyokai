@@ -10,125 +10,116 @@
   background-color: black;
   background-image: url("../assets/images/capa_home.png");
   background-repeat: no-repeat;
-  background-position: 100% center;
-  background-size: clamp(832px, 32.5vw, 1200px) auto;
+  background-position: right bottom;
+  background-size: clamp(883px, 32.5vw, 1200px) auto;
 
   color: white;
   margin-top: 60px;
 }
 
-.hero-content{
+.hero-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  /* gap: 14px; */
+}
 
-  width:100%;
-  display:flex;
-  flex-direction:column;
-  gap:14px;
+.hero-kanji {
+  width: 52%;
+  /* height: 65px; */
+  object-fit: contain;
+  margin-left: -10px;
+  /* margin-bottom: 4px; */
+}
+
+.hero-label {
+  font-size: clamp(12px, 2vw, 14px);
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.hero-name {
+  font-size: clamp(32px, 5vw, 64px);
+  font-weight: 700;
+  line-height: 1.05;
+  margin: 0;
+}
+
+.hero-credentials {
+  font-size: clamp(12px, 2vw, 13px);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  opacity: 0.7;
+  margin: 0 0 16px 0;
 
 }
 
-.hero-label{
+.seminar-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 
-  font-size:clamp(12px, 2vw, 14px);
-  letter-spacing:4px;
-  text-transform:uppercase;
-  opacity:0.7;
+  text-decoration: none;
 
-}
+  background: #b70c11;
+  color: white;
 
-.hero-name{
+  width: 100%;
+  max-width: 240px;
 
-  font-size:clamp(32px, 5vw, 64px);
-  font-weight:700;
-  line-height:1.05;
-  margin:0;
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
 
-}
+  border-radius: 6px;
 
-.hero-credentials{
-
-  font-size:clamp(12px, 2vw, 13px);
-  letter-spacing:2px;
-  text-transform:uppercase;
-  opacity:0.7;
-
-}
-
-.seminar-btn{
-
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-
-  text-decoration:none;
-
-  background:#b70c11;
-  color:white;
-
-  width:100%;
-  max-width:240px;
-
-  padding:12px 20px;
-  font-size:14px;
-  font-weight:600;
-
-  border-radius:6px;
-
-  cursor:pointer;
-  transition:all 0.25s ease;
-
+  cursor: pointer;
+  transition: all 0.25s ease;
 }
 
 .seminar-btn:visited,
 .seminar-btn:active,
-.seminar-btn:focus{
-  color:white;
-  text-decoration:none;
+.seminar-btn:focus {
+  color: white;
+  text-decoration: none;
 }
 
-.seminar-btn:hover{
-
-  background:#d11217;
-  transform:translateY(-2px);
-
+.seminar-btn:hover {
+  background: #d11217;
+  transform: translateY(-2px);
 }
 
-.seminar-btn:active{
-
-  transform:scale(0.98);
-
+.seminar-btn:active {
+  transform: scale(0.98);
 }
 
-@media(max-width:768px){
-
-.hero{
-
-    height:auto;
-    min-height:420px;
-    padding:100px 16px 60px;
-    background-size:cover;
-    background-position:73%;
-    justify-content:center;
-    position:relative;
-
+@media (max-width: 768px) {
+  .hero {
+    height: auto;
+    min-height: 420px;
+    padding: 100px 16px 60px;
+    background-size: cover;
+    background-position: 73% bottom;
+    justify-content: center;
+    position: relative;
   }
 
-.hero::before{
-
-    content:"";
-    position:absolute;
-    inset:0;
-    background:rgba(0,0,0,0.6);
-
+  .hero-kanji {
+    width: 72%;
   }
 
-.hero-content{
-
-    position:relative;
-    z-index:1;
-
-    align-items:center;
-    text-align:center;
-
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
   }
 
+  .hero-content {
+    position: relative;
+    z-index: 1;
+    align-items: center;
+    text-align: center;
+  }
 }
