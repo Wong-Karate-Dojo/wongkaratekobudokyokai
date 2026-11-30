@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react"
 import "../styles/navbar.css"
 import logo from "../assets/images/logo.jpg"
+import kanji from "../assets/images/wong_white.png"
 import { Link, useLocation } from "react-router-dom"
 import { HashLink } from "react-router-hash-link"
 
@@ -71,7 +72,13 @@ export default function Navbar(){
 
         <div className="logo">
           <img src={logo} alt="Wong Karate-Do" />
+          <img
+          src={kanji}
+          alt="Símbolo do Karate-Do"
+          className="navbar-kanji"
+        />
         </div>
+        
 
         <ul className={`menu ${open ? "open" : ""}`}>
 
